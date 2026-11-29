@@ -24,6 +24,7 @@ namespace OWOVRC.UI.Forms.Monitors
         // Preview
         private bool previewMode;
         private bool previewActive;
+        private const string SENSATION_NAME = "WindSensation_Test";
         private readonly WindSensation windSensation;
         private readonly VelocityEffectSettings effectSettings;
         private readonly OWOHelper owo;
@@ -35,7 +36,7 @@ namespace OWOVRC.UI.Forms.Monitors
             this.effectSettings = effectSettings;
             this.owo = owo;
 
-            windSensation = new WindSensation(VelocityEffect.SENSATION_DURATION);
+            windSensation = new WindSensation(VelocityEffect.SENSATION_DURATION, SENSATION_NAME);
 
 
             refreshTimer = new System.Timers.Timer()
@@ -276,9 +277,6 @@ namespace OWOVRC.UI.Forms.Monitors
             {
                 StartSensation();
             }
-
-            // prevent the effect from stopping the sensation
-            effectSettings.Enabled = !previewActive;
         }
 
         private void StartSensation()
