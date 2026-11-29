@@ -50,16 +50,16 @@ namespace OWOVRC.Classes.Effects
                     LastVelZ = 0;
                 }
 
-                if (owo.GetRunningSensations().ContainsKey(WindSensation._Name))
+                if (owo.GetRunningSensations().ContainsKey(windSensation.Name))
                 {
-                    owo.StopSensation(WindSensation._Name);
+                    owo.StopSensation(windSensation.Name);
                 }
                 return;
             }
 
             if ((IsGrounded && Settings.IgnoreWhenGrounded) || (IsSeated && Settings.IgnoreWhenSeated))
             {
-                owo.StopSensation(WindSensation._Name, true);
+                owo.StopSensation(windSensation.Name, true);
                 return;
             }
 
@@ -85,7 +85,7 @@ namespace OWOVRC.Classes.Effects
         {
             base.Stop();
 
-            owo.StopSensation(WindSensation._Name);
+            owo.StopSensation(windSensation.Name);
 
             Log.Debug("Velocity effect reset!");
         }

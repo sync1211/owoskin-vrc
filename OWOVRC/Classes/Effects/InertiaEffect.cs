@@ -31,7 +31,7 @@ namespace OWOVRC.Classes.Effects
         {
             if ((IsGrounded && Settings.IgnoreWhenGrounded) || (IsSeated && Settings.IgnoreWhenSeated))
             {
-                owo.StopSensation(InertiaSensation._Name, true);
+                owo.StopSensation(inertiaSensation.Name, true);
                 return;
             }
 
@@ -73,7 +73,7 @@ namespace OWOVRC.Classes.Effects
             base.Stop();
 
             // Stop sensation
-            owo.StopSensation(InertiaSensation._Name, true);
+            owo.StopSensation(inertiaSensation.Name, true);
         }
 
         public override void Dispose()
