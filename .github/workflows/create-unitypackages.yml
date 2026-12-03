@@ -34,7 +34,7 @@ jobs:
     - name: "Upload Example Avatar"
       uses: actions/upload-artifact@v7.0.2
       with:
-        path: 'output/Example Avatar.unitypackage'
+        path: 'Unity/output/Example Avatar.unitypackage'
         name: Example Avatar
     
     # OWOSkin Prefab
@@ -49,7 +49,7 @@ jobs:
     - name: "Upload OWOSkin Prefab"
       uses: actions/upload-artifact@v7.0.2
       with:
-        path: "output/OWOSkin Prefab.unitypackage"
+        path: "Unity/output/OWOSkin Prefab.unitypackage"
         name: OWOSkin Prefab
 
     # Additional Interactions
@@ -64,6 +64,6 @@ jobs:
     - name: "Upload Additional Interactions"
       uses: actions/upload-artifact@v7.0.2
       with:
-        path: "output/Additional Interactions.unitypackage"
+        path: "Unity/output/Additional Interactions.unitypackage"
 
         name: Additional Interactions
