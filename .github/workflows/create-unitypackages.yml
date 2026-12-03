@@ -18,7 +18,7 @@ jobs:
         working-directory: ./Unity
     steps:
     - name: Checkout
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7.0.1
 
     - run: mkdir output
 
@@ -32,7 +32,7 @@ jobs:
         package-path: 'output/Example Avatar.unitypackage'
         include-files: ./metaList
     - name: "Upload Example Avatar"
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7.0.2
       with:
         path: 'output/Example Avatar.unitypackage'
         name: Example Avatar
@@ -47,7 +47,7 @@ jobs:
         package-path: 'output/OWOSkin Prefab.unitypackage'
         include-files: ./metaList
     - name: "Upload OWOSkin Prefab"
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7.0.2
       with:
         path: "output/OWOSkin Prefab.unitypackage"
         name: OWOSkin Prefab
@@ -62,7 +62,7 @@ jobs:
         package-path: 'output/Additional Interactions.unitypackage'
         include-files: metaList
     - name: "Upload Additional Interactions"
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7.0.2
       with:
         path: "output/Additional Interactions.unitypackage"
 
