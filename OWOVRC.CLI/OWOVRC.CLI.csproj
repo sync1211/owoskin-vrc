@@ -32,13 +32,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\OWOVRC\OWOVRC.csproj">
-      <Properties Condition="$(DefineConstants.Contains('TARGET_LINUX'))">DefineConstants=TARGET_LINUX</Properties>
-    </ProjectReference>
-  </ItemGroup>
-  
-  <ItemGroup>
-    <ProjectReference Include="..\OWOVRC\OWOVRC.csproj">
       <Properties Condition="$(DefineConstants.Contains('TRIMMING_ENABLED'))">DefineConstants=TRIMMING_ENABLED</Properties>
+      <Properties Condition="$(DefineConstants.Contains('TARGET_LINUX'))">DefineConstants=TARGET_LINUX</Properties>
     </ProjectReference>
   </ItemGroup>
 
