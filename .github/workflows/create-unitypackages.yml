@@ -26,7 +26,7 @@ jobs:
     - name: "Collect files for Example Avatar"
       run: find 'Example Avatar/' -name \*.meta | tee ./metaList
     - name: "Create unitypackage for Example Avatar"
-      uses: "sync1211/create-unitypackage@master"
+      uses: "pCYSl5EDgo/create-unitypackage@master"
       with:
         working-folder: ./Unity
         package-path: 'output/Example Avatar.unitypackage'
@@ -41,7 +41,7 @@ jobs:
     - name: "Collect files for OWOSkin Prefab"
       run: find 'OWOSkin Prefab/' -name \*.meta | tee metaList
     - name: "Create unitypackage for OWOSkin Prefab"
-      uses: "sync1211/create-unitypackage@master"
+      uses: "pCYSl5EDgo/create-unitypackage@master"
       with:
         working-folder: ./Unity
         package-path: 'output/OWOSkin Prefab.unitypackage'
@@ -56,7 +56,7 @@ jobs:
     - name: "Collect files for Additional Interactions"
       run: find 'Additional Interactions/' -name \*.meta > metaList
     - name: "Create unitypackage for Additional Interactions"
-      uses: "sync1211/create-unitypackage@master"
+      uses: "pCYSl5EDgo/create-unitypackage@master"
       with:
         working-folder: ./Unity
         package-path: 'output/Additional Interactions.unitypackage'
