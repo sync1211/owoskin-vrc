@@ -27,7 +27,7 @@ namespace OWOVRC.Classes.Commandline
 
         private static readonly ImmutableDictionary<string, LogEventLevel> LogLevelMap = Logging.Levels
             .ToImmutableDictionary(
-                level => level.ToString().ToLower(),
+                level => level.ToString().ToLower(CultureInfo.InvariantCulture),
                 level => level
             );
 
@@ -100,7 +100,7 @@ namespace OWOVRC.Classes.Commandline
                 // Log level
                 else if (arg.StartsWith(LOG_LEVEL_ARG, StringComparison.OrdinalIgnoreCase))
                 {
-                    string argValue = arg.Substring(LOG_LEVEL_ARG.Length).ToLower();
+                    string argValue = arg.Substring(LOG_LEVEL_ARG.Length).ToLower(CultureInfo.InvariantCulture);
                     if (!LogLevelMap.TryGetValue(argValue, out LogEventLevel logLevel))
                     {
                         Log.Error("Invalid log level value: {Arg}", argValue);
