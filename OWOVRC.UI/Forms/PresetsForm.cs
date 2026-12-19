@@ -17,7 +17,7 @@ namespace OWOVRC.UI.Forms
         private readonly OSCPresetsSettings settings;
         private readonly BindingList<OSCSensationPreset> presets;
         private bool showCollisionDialog = true;
-        private const StringComparison stringComparison = StringComparison.CurrentCulture;
+        private const StringComparison stringComparison = StringComparison.Ordinal;
 
         private const string PLAY_BUTTON_COLUMN_NAME = "PlaySensationButtonColumn";
         private readonly OWOHelper? owo;

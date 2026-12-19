@@ -40,13 +40,13 @@ namespace OWOVRC.Classes.Commandline
                 string arg = args[i];
 
                 // Autostart
-                if (arg.Equals(AUTOSTART_SWITCH, StringComparison.CurrentCultureIgnoreCase))
+                if (arg.Equals(AUTOSTART_SWITCH, StringComparison.OrdinalIgnoreCase))
                 {
                     options.Autostart = true;
                 }
 
                 // CPU affinity
-                else if (arg.StartsWith(CPU_AFFINITY_ARG, StringComparison.CurrentCultureIgnoreCase))
+                else if (arg.StartsWith(CPU_AFFINITY_ARG, StringComparison.OrdinalIgnoreCase))
                 {
                     string argValue = arg.Substring(CPU_AFFINITY_ARG.Length).TrimStart('0', 'x');
                     if (!int.TryParse(argValue, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out int affinity) || affinity <= 0)
@@ -59,7 +59,7 @@ namespace OWOVRC.Classes.Commandline
                 }
 
                 // CPU affinity (inverted)
-                else if (arg.StartsWith(REVERSE_AFFINITY_ARG, StringComparison.CurrentCultureIgnoreCase))
+                else if (arg.StartsWith(REVERSE_AFFINITY_ARG, StringComparison.OrdinalIgnoreCase))
                 {
                     string argValue = arg.Substring(REVERSE_AFFINITY_ARG.Length).TrimStart('0', 'x');
                     if (!int.TryParse(argValue, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out int affinity) || affinity > CPUHelper.MaxAffinityValue)
@@ -78,7 +78,7 @@ namespace OWOVRC.Classes.Commandline
                 }
 
                 // Process priority
-                else if (arg.StartsWith(PROCESS_PRIORITY_ARG, StringComparison.CurrentCultureIgnoreCase))
+                else if (arg.StartsWith(PROCESS_PRIORITY_ARG, StringComparison.OrdinalIgnoreCase))
                 {
                     string argValue = arg.Substring(PROCESS_PRIORITY_ARG.Length);
                     if (!int.TryParse(argValue, out int priority))
@@ -98,7 +98,7 @@ namespace OWOVRC.Classes.Commandline
                 }
 
                 // Log level
-                else if (arg.StartsWith(LOG_LEVEL_ARG, StringComparison.CurrentCultureIgnoreCase))
+                else if (arg.StartsWith(LOG_LEVEL_ARG, StringComparison.OrdinalIgnoreCase))
                 {
                     string argValue = arg.Substring(LOG_LEVEL_ARG.Length).ToLower();
                     if (!LogLevelMap.TryGetValue(argValue, out LogEventLevel logLevel))

@@ -7,6 +7,7 @@ using OWOVRC.Classes.Settings;
 using Serilog;
 using System.Collections.Concurrent;
 using System.Collections.Immutable;
+using System.Globalization;
 
 namespace OWOVRC.Classes.Effects
 {
@@ -43,7 +44,7 @@ namespace OWOVRC.Classes.Effects
             foreach (KeyValuePair<string, Muscle> kvp in OWOMuscles.MusclesCaptialized)
             {
                 string muscleName = kvp.Key;
-                string muscleNameLower = muscleName.ToLower();
+                string muscleNameLower = muscleName.ToLower(CultureInfo.InvariantCulture);
 
                 Muscle muscle = kvp.Value;
 

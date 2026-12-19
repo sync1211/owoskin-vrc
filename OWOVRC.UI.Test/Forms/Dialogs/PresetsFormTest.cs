@@ -27,7 +27,7 @@ namespace OWOVRC.UI.Test.Forms.Dialogs
                 new OSCSensationPreset(true, "Test (4)", 1, 100, false, false, sensationStringDummy)
             ];
 
-            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.CurrentCultureIgnoreCase);
+            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.OrdinalIgnoreCase);
 
             Assert.AreEqual(expected, result);
         }
@@ -47,7 +47,7 @@ namespace OWOVRC.UI.Test.Forms.Dialogs
                 new OSCSensationPreset(true, "Test (4)", 1, 100, false, false, sensationStringDummy)
             ];
 
-            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.CurrentCultureIgnoreCase);
+            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.OrdinalIgnoreCase);
 
             Assert.AreEqual(expected, result);
         }
@@ -67,7 +67,7 @@ namespace OWOVRC.UI.Test.Forms.Dialogs
                 new OSCSensationPreset(true, "Test (4)", 1, 100, false, false, sensationStringDummy)
             ];
 
-            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.CurrentCultureIgnoreCase);
+            string result = PresetsForm.GetNonCollidingName(name, presets, StringComparison.OrdinalIgnoreCase);
 
             Assert.AreEqual(expected, result);
         }

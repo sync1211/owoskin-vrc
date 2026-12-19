@@ -171,7 +171,7 @@ namespace OWOVRC.Classes.Effects
             {
                 OWISensation owiSensation = sensations[i];
 
-                if (owiSensation.Sensation.Equals("STOP", StringComparison.CurrentCultureIgnoreCase))
+                if (owiSensation.Sensation.Equals("STOP", StringComparison.OrdinalIgnoreCase))
                 {
                     StopAllOWISensations();
                     return;

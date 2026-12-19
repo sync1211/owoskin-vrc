@@ -7,7 +7,7 @@
         private readonly string origName;
         private readonly StringComparison stringComparison;
 
-        public NameCollisionDialog(string name, StringComparison stringComparison = StringComparison.CurrentCultureIgnoreCase)
+        public NameCollisionDialog(string name, StringComparison stringComparison = StringComparison.OrdinalIgnoreCase)
         {
             InitializeComponent();
             descriptionLabel.Text = $"Please enter a new name for '{name}':";

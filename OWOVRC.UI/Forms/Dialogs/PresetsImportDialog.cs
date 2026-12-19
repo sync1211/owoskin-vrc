@@ -11,7 +11,7 @@ namespace OWOVRC.UI.Forms.Dialogs
         private readonly string presetName;
         private readonly StringComparison stringComparison;
 
-        public PresetsImportDialog(OSCSensationPreset[] presets, IEnumerable<OSCSensationPreset> existingPresets, string presetName = "Import", StringComparison stringComparison = StringComparison.CurrentCultureIgnoreCase)
+        public PresetsImportDialog(OSCSensationPreset[] presets, IEnumerable<OSCSensationPreset> existingPresets, string presetName = "Import", StringComparison stringComparison = StringComparison.OrdinalIgnoreCase)
         {
             InitializeComponent();
             Presets = [.. presets];
