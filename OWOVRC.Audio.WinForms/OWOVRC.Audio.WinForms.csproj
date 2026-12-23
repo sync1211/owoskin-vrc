@@ -11,6 +11,10 @@
     <Platforms>AnyCPU;x64</Platforms>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
   </PropertyGroup>
+  
+  <PropertyGroup>
+    <Features>runtime-async=on</Features>
+  </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Serilog" Version="4.4.0" />

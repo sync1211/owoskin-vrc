@@ -11,6 +11,10 @@
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <Platforms>AnyCPU;x64</Platforms>
   </PropertyGroup>
+  
+  <PropertyGroup>
+    <Features>runtime-async=on</Features>
+  </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\OWOVRC.Audio.WinForms\OWOVRC.Audio.WinForms.csproj" />
